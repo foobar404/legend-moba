@@ -1,0 +1,18 @@
+{
+  "formatVersion": 1,
+  "activeSceneId": "main",
+  "scenes": [
+    {
+      "id": "main",
+      "name": "Battlefield 1",
+      "file": "scene-main.json"
+    },
+    {
+      "id": "scene-2c272624-4973-4762-9580-ef12764d452f",
+      "name": "a",
+      "file": "scene-scene-2c272624-4973-4762-9580-ef12764d452f.json"
+    }
+  ],
+  "logicGroups": [],
+  "globalScriptFiles": []
+}

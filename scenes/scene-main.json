@@ -1,0 +1,1651 @@
+{
+  "formatVersion": 3,
+  "dimension": "3d",
+  "id": "main",
+  "scriptFiles": [
+    "scripts/New Script.js"
+  ],
+  "worldEnvironment": {
+    "type": "world-environment",
+    "background": "#d8dee2",
+    "skybox": "e4358fe2-b381-4430-a501-103d1683e08c",
+    "lighting": {
+      "ambientColor": "#ffffff",
+      "ambientIntensity": 1.7
+    }
+  },
+  "physics": {
+    "gravity": [
+      0,
+      -9.81,
+      0
+    ]
+  },
+  "camera": {
+    "position": [
+      0,
+      6,
+      21
+    ],
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "fieldOfView": 55
+  },
+  "entities": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "name": "Battlefield 1",
+      "isSceneRoot": true,
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "group"
+    },
+    {
+      "id": "99de4ed0-dbd8-4c99-bf5d-06014f914de5",
+      "name": "Floor",
+      "parentId": "00000000-0000-4000-8000-000000000001",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        -3.3182280279365877,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "group"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "name": "Key Light",
+      "parentId": "00000000-0000-4000-8000-000000000001",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        12,
+        4
+      ],
+      "rotation": [
+        -0.8,
+        0.5,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "light",
+      "lightType": "directional",
+      "color": "#ffffff",
+      "intensity": 2.2,
+      "range": 30,
+      "angle": 0.7,
+      "castShadow": false
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "name": "Ground",
+      "parentId": "00000000-0000-4000-8000-000000000001",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        -0.25,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        3.1036056683334237,
+        1,
+        1
+      ],
+      "type": "group"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000006",
+      "name": "Ground Collider",
+      "parentId": "00000000-0000-4000-8000-000000000004",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "collider",
+      "shape": "box",
+      "size": [
+        14,
+        0.5,
+        92
+      ],
+      "friction": 0.7,
+      "restitution": 0,
+      "isSensor": false
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000012",
+      "name": "Player Hero",
+      "parentId": "00000000-0000-4000-8000-000000000001",
+      "physicsType": "kinematic",
+      "mass": 1,
+      "lockRotation": true,
+      "position": [
+        0,
+        0.1,
+        28.4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7499999999999999,
+        0.7499999999999999,
+        0.7499999999999999
+      ],
+      "type": "group"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "name": "Camera",
+      "parentId": "00000000-0000-4000-8000-000000000001",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0.2215166384378533,
+        4.419291345189866,
+        31.15176041092102
+      ],
+      "rotation": [
+        -0.14092294747714393,
+        0.00704027860896735,
+        0.0009987485312935383
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "camera",
+      "projection": "perspective",
+      "active": true,
+      "orbitControls": false,
+      "fieldOfView": 55,
+      "orthographicSize": 10,
+      "nearClip": 0.1,
+      "farClip": 1000
+    },
+    {
+      "id": "614a7f9f-b332-458f-8844-e26d09c5c2e7",
+      "name": "Player Model",
+      "parentId": "00000000-0000-4000-8000-000000000012",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": true,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        2.9846330272414145,
+        0.08898863993298808,
+        -3.1176828001174894
+      ],
+      "scale": [
+        1.9999999999999998,
+        1.9999999999999998,
+        1.9999999999999998
+      ],
+      "type": "model",
+      "assetId": "b34ab91e-a7f1-4663-8197-445a4f96fe89",
+      "animationAssetId": "d2531d19-2252-4191-97cb-51003b97bced",
+      "autoPlay": true,
+      "loop": true,
+      "animation": "__flux_model_animation_d2531d19-2252-4191-97cb-51003b97bced"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000015",
+      "name": "Player Collider",
+      "parentId": "00000000-0000-4000-8000-000000000012",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": true,
+      "position": [
+        0,
+        0.8,
+        -0.25896849975318226
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.3459061165760497,
+        1.3459061165760497,
+        1.3459061165760497
+      ],
+      "type": "collider",
+      "shape": "capsule",
+      "size": [
+        0.8,
+        1.6,
+        0.8
+      ],
+      "friction": 0.4,
+      "restitution": 0,
+      "isSensor": false
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000017",
+      "name": "Player Health Fill",
+      "parentId": "00000000-0000-4000-8000-000000000012",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        2.25,
+        -0.06
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "geometry",
+      "geometryType": "box",
+      "color": "#68b681",
+      "size": [
+        1.4,
+        0.09,
+        0.1
+      ],
+      "roughness": 0.9,
+      "metalness": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000018",
+      "name": "Friendly Core",
+      "parentId": "00000000-0000-4000-8000-000000000001",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        0.1,
+        38.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "group"
+    },
+    {
+      "id": "b85a99a9-a06f-4280-bcf9-880b7f755ef5",
+      "name": "Model",
+      "parentId": "00000000-0000-4000-8000-000000000018",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        3.141592653589793,
+        -1.2246467991473532e-16,
+        3.141592653589793
+      ],
+      "scale": [
+        6.5,
+        6.5,
+        6.5
+      ],
+      "type": "model",
+      "assetId": "afa7825d-74af-4dcd-a69c-2ef9fb561bbe",
+      "autoPlay": true,
+      "loop": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000020",
+      "name": "Friendly Core Collider",
+      "parentId": "00000000-0000-4000-8000-000000000018",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        1.5,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "collider",
+      "shape": "box",
+      "size": [
+        2.7,
+        3,
+        2.7
+      ],
+      "friction": 0.5,
+      "restitution": 0,
+      "isSensor": false
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000022",
+      "name": "Friendly Core Health Fill",
+      "parentId": "00000000-0000-4000-8000-000000000018",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        3.4,
+        -0.06
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "geometry",
+      "geometryType": "box",
+      "color": "#6fa8c3",
+      "size": [
+        2.25,
+        0.1,
+        0.1
+      ],
+      "roughness": 0.9,
+      "metalness": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000023",
+      "name": "Enemy Core",
+      "parentId": "00000000-0000-4000-8000-000000000001",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        0.1,
+        -38.2
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "group"
+    },
+    {
+      "id": "258e2910-0cb2-4913-a43a-9e6a234318c5",
+      "name": "Model",
+      "parentId": "00000000-0000-4000-8000-000000000023",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        6.5,
+        6.5,
+        6.5
+      ],
+      "type": "model",
+      "assetId": "da2b371f-d595-47f2-a732-e50c8f102251",
+      "autoPlay": true,
+      "loop": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000026",
+      "name": "Enemy Core Collider",
+      "parentId": "00000000-0000-4000-8000-000000000023",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        1.5,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "collider",
+      "shape": "box",
+      "size": [
+        2.7,
+        3,
+        2.7
+      ],
+      "friction": 0.5,
+      "restitution": 0,
+      "isSensor": false
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000028",
+      "name": "Enemy Core Health Fill",
+      "parentId": "00000000-0000-4000-8000-000000000023",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        4.1,
+        -0.06
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "geometry",
+      "geometryType": "box",
+      "color": "#c77a71",
+      "size": [
+        2.25,
+        0.1,
+        0.1
+      ],
+      "roughness": 0.9,
+      "metalness": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000029",
+      "name": "Blue Tower",
+      "parentId": "00000000-0000-4000-8000-000000000001",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        0.1,
+        19.1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "group"
+    },
+    {
+      "id": "f7590c53-bfbd-416d-82d1-d8e61f4cc5ec",
+      "name": "Model",
+      "parentId": "00000000-0000-4000-8000-000000000029",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -3.141592653589793,
+        1.2246467991473532e-16,
+        -3.141592653589793
+      ],
+      "scale": [
+        5.7506418298358986,
+        5.7506418298358986,
+        5.7506418298358986
+      ],
+      "type": "model",
+      "assetId": "861730a3-281c-4e3b-a520-08b00bafbf69",
+      "autoPlay": true,
+      "loop": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000032",
+      "name": "Blue Tower Health",
+      "parentId": "00000000-0000-4000-8000-000000000029",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        6.564834254251561,
+        -0.008786876901577756
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        2.194305051464734,
+        1.7351746208389878,
+        3.3520996396102767
+      ],
+      "type": "geometry",
+      "geometryType": "box",
+      "color": "#7dd576",
+      "size": [
+        1.6,
+        0.09,
+        0.1
+      ],
+      "roughness": 0.9,
+      "metalness": 0,
+      "material": {
+        "baseColor": "#7dd576"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000033",
+      "name": "Red Tower",
+      "parentId": "00000000-0000-4000-8000-000000000001",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        0.1,
+        -19.1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "group"
+    },
+    {
+      "id": "979275d7-e0b0-4262-b730-22c194c90005",
+      "name": "Model",
+      "parentId": "00000000-0000-4000-8000-000000000033",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        5.75,
+        5.75,
+        5.75
+      ],
+      "type": "model",
+      "assetId": "861730a3-281c-4e3b-a520-08b00bafbf69",
+      "autoPlay": true,
+      "loop": true
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000036",
+      "name": "Red Tower Health",
+      "parentId": "00000000-0000-4000-8000-000000000033",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        6.440064997521895,
+        0.22451626962142157
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.9333036158451606,
+        1.411790693032801,
+        0.01
+      ],
+      "type": "geometry",
+      "geometryType": "box",
+      "color": "#db827a",
+      "size": [
+        1.6,
+        0.09,
+        0.1
+      ],
+      "roughness": 0.9,
+      "metalness": 0
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000037",
+      "name": "Melee Minion Template",
+      "parentId": "00000000-0000-4000-8000-000000000001",
+      "physicsType": "kinematic",
+      "mass": 1,
+      "lockRotation": true,
+      "position": [
+        -5,
+        0.1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "group"
+    },
+    {
+      "id": "05ccf832-1963-46ce-8e79-1e906be36bd9",
+      "name": "Melee Body",
+      "parentId": "00000000-0000-4000-8000-000000000037",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -3.141592653589793,
+        1.2246467991473532e-16,
+        -3.141592653589793
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "model",
+      "assetId": "07ae48e9-27d1-443f-a1cc-e6054dee7a51",
+      "autoPlay": true,
+      "loop": true,
+      "animation": "double fist smash"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000039",
+      "name": "Melee Minion Template Collider",
+      "parentId": "00000000-0000-4000-8000-000000000037",
+      "enabled": false,
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": true,
+      "position": [
+        0,
+        0.39126713102371213,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "collider",
+      "shape": "box",
+      "size": [
+        0.58,
+        0.72,
+        0.58
+      ],
+      "friction": 0.4,
+      "restitution": 0,
+      "isSensor": false
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000040",
+      "name": "Melee Minion Template Health",
+      "parentId": "00000000-0000-4000-8000-000000000037",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        0.85,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "geometry",
+      "geometryType": "box",
+      "color": "#41b949",
+      "size": [
+        0.56,
+        0.07,
+        0.08
+      ],
+      "roughness": 0.9,
+      "metalness": 0,
+      "material": {
+        "baseColor": "#41b949"
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000041",
+      "name": "Ranged Minion Template",
+      "parentId": "00000000-0000-4000-8000-000000000001",
+      "physicsType": "kinematic",
+      "mass": 1,
+      "lockRotation": true,
+      "position": [
+        1.3033005475049197,
+        0.1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "group"
+    },
+    {
+      "id": "17d5c053-8446-48ff-bc11-17b343a49951",
+      "name": "Animation",
+      "parentId": "00000000-0000-4000-8000-000000000041",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "animation",
+      "animation": {
+        "snapshots": [
+          {
+            "duration": 2,
+            "transforms": {
+              "6a820b3e-dfed-45a3-a86e-20873d43dc09": {
+                "position": [
+                  -5,
+                  -0.1,
+                  0
+                ],
+                "rotation": [
+                  -3.141592653589793,
+                  1.2246467991473532e-16,
+                  -3.141592653589793
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ],
+                "material": {
+                  "baseColor": null,
+                  "opacity": null
+                }
+              }
+            }
+          },
+          {
+            "duration": 2,
+            "transforms": {
+              "6a820b3e-dfed-45a3-a86e-20873d43dc09": {
+                "position": [
+                  -5,
+                  -0.0027400441912614204,
+                  1.1910909356638474e-17
+                ],
+                "rotation": [
+                  -3.141592653589793,
+                  1.2246467991473532e-16,
+                  -3.141592653589793
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ],
+                "material": {
+                  "baseColor": null,
+                  "opacity": null
+                }
+              }
+            }
+          }
+        ],
+        "loop": true,
+        "pingPong": true
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000044",
+      "name": "Ranged Minion Template Collider",
+      "parentId": "00000000-0000-4000-8000-000000000041",
+      "enabled": false,
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": true,
+      "position": [
+        -4.982274313252641,
+        0.26,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "collider",
+      "shape": "box",
+      "size": [
+        0.54,
+        0.72,
+        0.54
+      ],
+      "friction": 0.4,
+      "restitution": 0,
+      "isSensor": false
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000045",
+      "name": "Ranged Minion Template Health",
+      "parentId": "00000000-0000-4000-8000-000000000041",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        -5.00237151857898,
+        0.9692463889266728,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "geometry",
+      "geometryType": "box",
+      "color": "#75b5d5",
+      "size": [
+        0.56,
+        0.07,
+        0.08
+      ],
+      "roughness": 0.9,
+      "metalness": 0
+    },
+    {
+      "id": "6a820b3e-dfed-45a3-a86e-20873d43dc09",
+      "name": "Model",
+      "parentId": "17d5c053-8446-48ff-bc11-17b343a49951",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        -5,
+        -0.0027400441912614204,
+        1.1910909356638474e-17
+      ],
+      "rotation": [
+        -3.141592653589793,
+        1.2246467991473532e-16,
+        -3.141592653589793
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "model",
+      "assetId": "d2e5bdb6-709d-400a-a566-c032a032611b",
+      "autoPlay": true,
+      "loop": true
+    },
+    {
+      "id": "6736c86a-2be3-450d-8390-3fd2797afefe",
+      "name": "Model",
+      "parentId": "97943b5f-7894-4ea7-914f-bccc535b0c00",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        -0.17645263671875,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "model",
+      "assetId": "3717a137-ac70-4993-b6a1-1ef21bce7916",
+      "autoPlay": true,
+      "loop": true
+    },
+    {
+      "id": "97943b5f-7894-4ea7-914f-bccc535b0c00",
+      "name": "Floor Part",
+      "parentId": "99de4ed0-dbd8-4c99-bf5d-06014f914de5",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        1.7782418819960042,
+        39.03401739552629
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        10.439062219590728,
+        10.439062219590728,
+        10.439062219590728
+      ],
+      "type": "collider",
+      "shape": "box",
+      "size": [
+        1.0171925020217896,
+        0.3729052734375,
+        1.0200001192092896
+      ],
+      "friction": 0.5,
+      "restitution": 0,
+      "isSensor": false
+    },
+    {
+      "id": "d39d3242-8719-47bd-adad-4e7f68c7f32c",
+      "name": "Floor Part Copy",
+      "parentId": "99de4ed0-dbd8-4c99-bf5d-06014f914de5",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        -0.2350971773119639,
+        1.7782418819960042,
+        29.91132908830687
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        10.439062219590728,
+        10.439062219590728,
+        10.439062219590728
+      ],
+      "type": "collider",
+      "shape": "box",
+      "size": [
+        1.0171925020217896,
+        0.3729052734375,
+        1.0200001192092896
+      ],
+      "friction": 0.5,
+      "restitution": 0,
+      "isSensor": false
+    },
+    {
+      "id": "2da1648f-78c5-464b-b04d-554dca12d70c",
+      "name": "Model",
+      "parentId": "d39d3242-8719-47bd-adad-4e7f68c7f32c",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        -0.17645263671875,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "model",
+      "assetId": "3717a137-ac70-4993-b6a1-1ef21bce7916",
+      "autoPlay": true,
+      "loop": true
+    },
+    {
+      "id": "96aed0ca-1dd8-444b-8153-a5016061642f",
+      "name": "Floor Part Copy Copy",
+      "parentId": "99de4ed0-dbd8-4c99-bf5d-06014f914de5",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        -0.2350971773119639,
+        1.7782418819960042,
+        21.315107508600303
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        10.439062219590728,
+        10.439062219590728,
+        10.439062219590728
+      ],
+      "type": "collider",
+      "shape": "box",
+      "size": [
+        1.0171925020217896,
+        0.3729052734375,
+        1.0200001192092896
+      ],
+      "friction": 0.5,
+      "restitution": 0,
+      "isSensor": false
+    },
+    {
+      "id": "eb6272c1-c7a4-429e-a92e-f2509fb5f401",
+      "name": "Model",
+      "parentId": "96aed0ca-1dd8-444b-8153-a5016061642f",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        -0.17645263671875,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "model",
+      "assetId": "3717a137-ac70-4993-b6a1-1ef21bce7916",
+      "autoPlay": true,
+      "loop": true
+    },
+    {
+      "id": "3b6bb628-cba3-4d20-a0f3-04c825837c1b",
+      "name": "Floor Part Copy Copy Copy",
+      "parentId": "99de4ed0-dbd8-4c99-bf5d-06014f914de5",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        -0.2350971773119639,
+        1.7782418819960042,
+        12.81644862123784
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        10.439062219590728,
+        10.439062219590728,
+        10.439062219590728
+      ],
+      "type": "collider",
+      "shape": "box",
+      "size": [
+        1.0171925020217896,
+        0.3729052734375,
+        1.0200001192092896
+      ],
+      "friction": 0.5,
+      "restitution": 0,
+      "isSensor": false
+    },
+    {
+      "id": "42d96dca-5cbf-4e50-9d0f-0a9c6cdeb266",
+      "name": "Model",
+      "parentId": "3b6bb628-cba3-4d20-a0f3-04c825837c1b",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        -0.17645263671875,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "model",
+      "assetId": "3717a137-ac70-4993-b6a1-1ef21bce7916",
+      "autoPlay": true,
+      "loop": true
+    },
+    {
+      "id": "b93f89b5-8c0d-446d-9a80-331fd3de5182",
+      "name": "Floor Part Copy Copy Copy Copy",
+      "parentId": "99de4ed0-dbd8-4c99-bf5d-06014f914de5",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        -0.2350971773119639,
+        1.7782418819960042,
+        4.130827370697283
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        10.439062219590728,
+        10.439062219590728,
+        10.439062219590728
+      ],
+      "type": "collider",
+      "shape": "box",
+      "size": [
+        1.0171925020217896,
+        0.3729052734375,
+        1.0200001192092896
+      ],
+      "friction": 0.5,
+      "restitution": 0,
+      "isSensor": false
+    },
+    {
+      "id": "bdf59a05-ca42-49da-afb3-50f0982934d0",
+      "name": "Model",
+      "parentId": "b93f89b5-8c0d-446d-9a80-331fd3de5182",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        -0.17645263671875,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "model",
+      "assetId": "3717a137-ac70-4993-b6a1-1ef21bce7916",
+      "autoPlay": true,
+      "loop": true
+    },
+    {
+      "id": "302da949-26fa-4d62-a9fe-4b167ef47d32",
+      "name": "Floor Part Copy Copy Copy Copy Copy",
+      "parentId": "99de4ed0-dbd8-4c99-bf5d-06014f914de5",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        -0.2350971773119639,
+        1.7782418819960042,
+        -4.245320069040533
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        10.439062219590728,
+        10.439062219590728,
+        10.439062219590728
+      ],
+      "type": "collider",
+      "shape": "box",
+      "size": [
+        1.0171925020217896,
+        0.3729052734375,
+        1.0200001192092896
+      ],
+      "friction": 0.5,
+      "restitution": 0,
+      "isSensor": false
+    },
+    {
+      "id": "ad566b63-b21d-4caf-a3e8-9f62165bcc61",
+      "name": "Model",
+      "parentId": "302da949-26fa-4d62-a9fe-4b167ef47d32",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        -0.17645263671875,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "model",
+      "assetId": "3717a137-ac70-4993-b6a1-1ef21bce7916",
+      "autoPlay": true,
+      "loop": true
+    },
+    {
+      "id": "a6725f55-b66d-493b-b2cd-d699df96dd88",
+      "name": "Floor Part Copy Copy Copy Copy Copy Copy",
+      "parentId": "99de4ed0-dbd8-4c99-bf5d-06014f914de5",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        -0.2350971773119639,
+        1.7782418819960042,
+        -12.852856148586286
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        10.439062219590728,
+        10.439062219590728,
+        10.439062219590728
+      ],
+      "type": "collider",
+      "shape": "box",
+      "size": [
+        1.0171925020217896,
+        0.3729052734375,
+        1.0200001192092896
+      ],
+      "friction": 0.5,
+      "restitution": 0,
+      "isSensor": false
+    },
+    {
+      "id": "e0281eae-7d03-47ae-aa0a-5a306b2e38ac",
+      "name": "Model",
+      "parentId": "a6725f55-b66d-493b-b2cd-d699df96dd88",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        -0.17645263671875,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "model",
+      "assetId": "3717a137-ac70-4993-b6a1-1ef21bce7916",
+      "autoPlay": true,
+      "loop": true
+    },
+    {
+      "id": "d3b04030-29aa-4ff0-8683-f07d9d89502f",
+      "name": "Floor Part Copy Copy Copy Copy Copy Copy Copy",
+      "parentId": "99de4ed0-dbd8-4c99-bf5d-06014f914de5",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        -0.2350971773119639,
+        1.7782418819960042,
+        -21.48124369002147
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        10.439062219590728,
+        10.439062219590728,
+        10.439062219590728
+      ],
+      "type": "collider",
+      "shape": "box",
+      "size": [
+        1.0171925020217896,
+        0.3729052734375,
+        1.0200001192092896
+      ],
+      "friction": 0.5,
+      "restitution": 0,
+      "isSensor": false
+    },
+    {
+      "id": "7b718021-f62e-4611-8427-1b4d0ea57bce",
+      "name": "Model",
+      "parentId": "d3b04030-29aa-4ff0-8683-f07d9d89502f",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        -0.17645263671875,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "model",
+      "assetId": "3717a137-ac70-4993-b6a1-1ef21bce7916",
+      "autoPlay": true,
+      "loop": true
+    },
+    {
+      "id": "c5f579a9-ea08-4661-adf0-b0cd7997f497",
+      "name": "Floor Part Copy Copy Copy Copy Copy Copy Copy Copy",
+      "parentId": "99de4ed0-dbd8-4c99-bf5d-06014f914de5",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        -0.2350971773119639,
+        1.7782418819960042,
+        -29.734994156818992
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        10.439062219590728,
+        10.439062219590728,
+        10.439062219590728
+      ],
+      "type": "collider",
+      "shape": "box",
+      "size": [
+        1.0171925020217896,
+        0.3729052734375,
+        1.0200001192092896
+      ],
+      "friction": 0.5,
+      "restitution": 0,
+      "isSensor": false
+    },
+    {
+      "id": "58af866e-c0ca-40de-91a7-44733cb9fe34",
+      "name": "Model",
+      "parentId": "c5f579a9-ea08-4661-adf0-b0cd7997f497",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        -0.17645263671875,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "model",
+      "assetId": "3717a137-ac70-4993-b6a1-1ef21bce7916",
+      "autoPlay": true,
+      "loop": true
+    },
+    {
+      "id": "58fb32fc-fca5-4e51-92c7-72c0e8b8bd12",
+      "name": "Floor Part Copy Copy Copy Copy Copy Copy Copy Copy Copy",
+      "parentId": "99de4ed0-dbd8-4c99-bf5d-06014f914de5",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        -0.2350971773119639,
+        1.7782418819960042,
+        -38.394222266540105
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        10.439062219590728,
+        10.439062219590728,
+        10.439062219590728
+      ],
+      "type": "collider",
+      "shape": "box",
+      "size": [
+        1.0171925020217896,
+        0.3729052734375,
+        1.0200001192092896
+      ],
+      "friction": 0.5,
+      "restitution": 0,
+      "isSensor": false
+    },
+    {
+      "id": "7d32d4f6-1be1-4d57-b038-577e1444ab11",
+      "name": "Model",
+      "parentId": "58fb32fc-fca5-4e51-92c7-72c0e8b8bd12",
+      "physicsType": "static",
+      "mass": 1,
+      "lockRotation": false,
+      "position": [
+        0,
+        -0.17645263671875,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "type": "model",
+      "assetId": "3717a137-ac70-4993-b6a1-1ef21bce7916",
+      "autoPlay": true,
+      "loop": true
+    }
+  ]
+}

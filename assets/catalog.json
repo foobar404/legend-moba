@@ -1,0 +1,184 @@
+{
+  "formatVersion": 1,
+  "assets": [
+    {
+      "id": "b34ab91e-a7f1-4663-8197-445a4f96fe89",
+      "name": "earth-fighter",
+      "fileName": "earth-fighter.glb",
+      "fileStorage": "flat",
+      "fileNames": [
+        "earth-fighter.glb"
+      ],
+      "kind": "model",
+      "sizeBytes": 20276324,
+      "importedAt": "2026-11-17T23:37:15.755Z"
+    },
+    {
+      "id": "a81654ec-a0c6-4e57-9639-d135af1b70df",
+      "name": "Oni Warrior Back View",
+      "fileName": "Oni Warrior Back View.png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Oni Warrior Back View.png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 1308207,
+      "importedAt": "2026-11-17T23:37:15.869Z"
+    },
+    {
+      "id": "359270cf-8a70-4c02-8744-44779d432c5f",
+      "name": "Moss-Cloaked Oni Warrior Render",
+      "fileName": "Moss-Cloaked Oni Warrior Render.png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Moss-Cloaked Oni Warrior Render.png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 1401921,
+      "importedAt": "2026-11-17T23:37:15.929Z"
+    },
+    {
+      "id": "d2e5bdb6-709d-400a-a566-c032a032611b",
+      "name": "range-bot",
+      "fileName": "range-bot.glb",
+      "fileStorage": "flat",
+      "fileNames": [
+        "range-bot.glb"
+      ],
+      "kind": "model",
+      "sizeBytes": 6873428,
+      "importedAt": "2026-11-18T21:12:23.509Z"
+    },
+    {
+      "id": "07ae48e9-27d1-443f-a1cc-e6054dee7a51",
+      "name": "meele-bot",
+      "fileName": "meele-bot.glb",
+      "fileStorage": "flat",
+      "fileNames": [
+        "meele-bot.glb"
+      ],
+      "kind": "model",
+      "sizeBytes": 7225348,
+      "importedAt": "2026-11-18T21:12:23.534Z"
+    },
+    {
+      "id": "cc247150-05ec-4dcb-b6cf-faa09b0e54ef",
+      "name": "Elemental Constructs Lineup",
+      "fileName": "Elemental Constructs Lineup.png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Elemental Constructs Lineup.png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 1408702,
+      "importedAt": "2026-11-18T21:12:23.546Z"
+    },
+    {
+      "id": "861730a3-281c-4e3b-a520-08b00bafbf69",
+      "name": "tower",
+      "fileName": "tower.glb",
+      "fileStorage": "flat",
+      "fileNames": [
+        "tower.glb"
+      ],
+      "kind": "model",
+      "sizeBytes": 7267508,
+      "importedAt": "2026-11-18T22:13:13.584Z"
+    },
+    {
+      "id": "e4358fe2-b381-4430-a501-103d1683e08c",
+      "name": "Seamless Fantasy Jungle Skybox Panorama",
+      "fileName": "Seamless Fantasy Jungle Skybox Panorama.png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Seamless Fantasy Jungle Skybox Panorama.png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 2648895,
+      "importedAt": "2026-11-19T20:16:33.125Z"
+    },
+    {
+      "id": "08557129-fed7-404c-8b78-5a1eabaf8d06",
+      "name": "Cartoon Waterfall and Splash FX Sheet",
+      "fileName": "Cartoon Waterfall and Splash FX Sheet.png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Cartoon Waterfall and Splash FX Sheet.png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 772742,
+      "importedAt": "2026-11-19T22:16:04.259Z"
+    },
+    {
+      "id": "0faf28c5-bdd5-4fc4-8ac0-74e2a3605abc",
+      "name": "Vibrant Tropical Foliage Prop Collection",
+      "fileName": "Vibrant Tropical Foliage Prop Collection.png",
+      "fileStorage": "flat",
+      "fileNames": [
+        "Vibrant Tropical Foliage Prop Collection.png"
+      ],
+      "kind": "texture",
+      "sizeBytes": 1394150,
+      "importedAt": "2026-11-19T22:16:04.268Z"
+    },
+    {
+      "id": "3717a137-ac70-4993-b6a1-1ef21bce7916",
+      "name": "tile-1",
+      "fileName": "tile-1.glb",
+      "fileStorage": "flat",
+      "fileNames": [
+        "tile-1.glb"
+      ],
+      "kind": "model",
+      "sizeBytes": 2470600,
+      "importedAt": "2026-11-19T22:16:20.819Z"
+    },
+    {
+      "id": "da2b371f-d595-47f2-a732-e50c8f102251",
+      "name": "home-2",
+      "fileName": "home-2.glb",
+      "fileStorage": "flat",
+      "fileNames": [
+        "home-2.glb"
+      ],
+      "kind": "model",
+      "sizeBytes": 2156852,
+      "importedAt": "2026-11-19T23:02:41.303Z"
+    },
+    {
+      "id": "afa7825d-74af-4dcd-a69c-2ef9fb561bbe",
+      "name": "home-1",
+      "fileName": "home-1.glb",
+      "fileStorage": "flat",
+      "fileNames": [
+        "home-1.glb"
+      ],
+      "kind": "model",
+      "sizeBytes": 2284516,
+      "importedAt": "2026-11-19T23:02:45.093Z"
+    },
+    {
+      "id": "67dbb38e-f63f-4dfc-ac78-54daadd3fad3",
+      "name": "Idle Animation",
+      "fileName": "Neck Stretching.fbx",
+      "animationNameOverrides": {
+        "mixamo.com": "idle"
+      },
+      "kind": "model",
+      "sizeBytes": 658528,
+      "importedAt": "2026-11-19T23:02:55.691Z"
+    },
+    {
+      "id": "d2531d19-2252-4191-97cb-51003b97bced",
+      "name": "idle",
+      "fileName": "animation-idle.json",
+      "fileStorage": "flat",
+      "fileNames": [
+        "animation-idle.json"
+      ],
+      "kind": "animation",
+      "sizeBytes": 743182,
+      "importedAt": "2026-11-19T23:11:25.317Z"
+    }
+  ]
+}
